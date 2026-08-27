@@ -1,0 +1,6 @@
+Line 1
+Line 2 with "double quotes"
+Line 3 with 'single quotes'
+Line 4 with $variable
+Line 5 with `command`
+Line 6 with \ backslash

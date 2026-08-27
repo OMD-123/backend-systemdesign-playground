@@ -1,0 +1,4 @@
+Here is a backtick: `echo hi`
+Here is a single quote: '
+Here is a double quote: "
+END_TEST
